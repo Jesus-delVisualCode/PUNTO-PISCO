@@ -4,7 +4,7 @@
 
 .portada-punto {
     width: 100%;
-    overflow: hidden;
+    overflow: clip;
     background-color: var(--color-fondo);
 }
 

@@ -1,0 +1,24 @@
+/* Ajustes funcionales; conserva las clases y estilos originales. */
+[hidden] { display: none !important; }
+.pp-status { padding: 1.3rem; background: #fff; border: 1px solid #e5deed; border-radius: 8px; color: var(--color-texto-secundario); margin: 0 0 1rem; font-size: .95rem; grid-column: 1 / -1; width: 100%; }
+.pp-status a, .pp-status button { color: var(--color-morado-medio); }
+.pp-paginacion { display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 1.5rem 0; }
+.pp-paginacion button { background: var(--color-morado); color: white; border: 0; padding: .6rem 1.25rem; border-radius: 5px; }
+.pp-paginacion button:disabled { opacity: .45; }
+.pp-ad-img { max-width: 100%; height: auto; object-fit: contain; display: block; margin: auto; }
+.pp-ad-link { display: block; }
+.pp-ad-empty { font-size: .8rem; padding: .75rem; color: var(--color-texto-secundario); }
+.pp-article-video { width: 100%; max-height: 540px; }
+.pp-tags { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1rem; color: var(--color-morado); font-size: .85rem; }
+.pp-tags span { border: 1px solid #e2d4ef; border-radius: 20px; padding: .3rem .7rem; }
+.pp-contacto-datos { overflow-wrap: anywhere; }
+.cabecera-punto h1 { text-align: center; overflow-wrap: anywhere; }
+.menu-punto .navbar-nav { flex-wrap: wrap; justify-content: center; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+ .menu-punto .nav-link { padding: 15px 7px !important; font-size: 11px; }
+ .menu-punto .navbar-nav { gap: 2px; }
+}
+@media (max-width: 360px) {
+ .cabecera-punto h1 { font-size: 18px; }
+ .cabecera-redes { gap: 5px; }
+}
